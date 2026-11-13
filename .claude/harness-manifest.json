@@ -24,11 +24,7 @@
     },
     {
       "path": ".claude/hooks/pre-bash-gate.sh",
-      "sha256": "6046473689f8eab407bc94310c77fdd2163b3118a09bf966aa493390652ae1a7"
-    },
-    {
-      "path": ".claude/hooks/pre-browser-profile-gate.sh",
-      "sha256": "358ec503235982886bfc95e55173585c2db2c7acdd0d4a02237d5d8a9182aba7"
+      "sha256": "fbfb430115c9b88c06bdb5d4e2ce71058593d3376cb28852c856c3081c2fa0d4"
     },
     {
       "path": ".claude/hooks/pre-commit-deploy-doc.sh",
@@ -44,11 +40,11 @@
     },
     {
       "path": ".claude/hooks/pre-edit-orchestrator-gate.sh",
-      "sha256": "ce7ac2a7355623e7317e49cc8d77ec696c0ee7ef7c913e668b578948d05130a8"
+      "sha256": "b4fe16a45f3bab8de3c18fdee721eed18e4fd0e7569b3a24a02e3d1c067a7b4e"
     },
     {
       "path": ".claude/hooks/pre-edit-service-alert-gate.sh",
-      "sha256": "8cd1a32537518d8c073091005b5325fb57e41a2ea5ea44c8a2002d0b186e8891"
+      "sha256": "7eba64aaaaf7a7cfb83a1e7fc2cdc46a5a227fa518fa53709cf47b8e178e998e"
     },
     {
       "path": ".claude/hooks/pre-read-inject-dir-doc.sh",
@@ -56,67 +52,19 @@
     },
     {
       "path": ".claude/hooks/pre-task-dispatch-gate.sh",
-      "sha256": "4e8be3ae96da83c4f56778730945c7128eaebd9659046d1be2b106602fb59728"
+      "sha256": "6f6064d1699d14fc0f9c83ed73934f6bb93df927af548a8e223d26b2aaf46fef"
     },
     {
       "path": ".claude/hooks/session-start.sh",
-      "sha256": "5a64e650a82b0a03d766e72fbbf447b4a4fbb982e9880d59bcfa0cafd00691f8"
+      "sha256": "eaac6a193ccbe6455558c34e8094cf15640bcfa4507257fec0bd02959a4174a1"
     },
     {
       "path": ".claude/hooks/subagent-stop-record.sh",
       "sha256": "2240462ddde1b783ffa12250d7ede7ddc81b2ed65f314c0f4191313c9acb7e2a"
     },
     {
-      "path": ".claude/rules/common/git-conventions.md",
-      "sha256": "00f1670de40dabd01810454f6d2990d8a9f91f5449d7855d2cab840fa83d7aa3"
-    },
-    {
-      "path": ".claude/skills/ace-apk-game-remaker/SKILL.md",
-      "sha256": "b36b9d89b2b7e106048f07242f7c93e32762f706a461b6449d6fd52b5447b156"
-    },
-    {
-      "path": ".claude/skills/ace-browser-proxy/SKILL.md",
-      "sha256": "d5c8d1546a794848a09f8ec53b70265ee7fb1ae864f200298d9bbcb6a2bef527"
-    },
-    {
-      "path": ".claude/skills/ace-browser-proxy/browser-proxy.sh",
-      "sha256": "e18f90d5ebdca0d18089561eb7d62029355261c6127238ef0e382ec4bd9aa6ec"
-    },
-    {
-      "path": ".claude/skills/ace-veepn/SKILL.md",
-      "sha256": "aecdc776822aa260445acaadbd6e2bf3f51653b5ad072d846b9247f60fbdbe2b"
-    },
-    {
-      "path": ".claude/skills/ace-veepn/check.sh",
-      "sha256": "4ccf3604fe01fd2e706953f214d0fcec3f8314348a7016269acc08d016c0afca"
-    },
-    {
-      "path": ".claude/skills/ace-veepn/close.mjs",
-      "sha256": "8bf665911a09989dc21fbc85891bc78a280124ee4bd8474f1533de7628ba574e"
-    },
-    {
-      "path": ".claude/skills/ace-veepn/launch.sh",
-      "sha256": "f4a42d78dc0868c2ead0605c76f79e34b2a74e91bf50da2892a6177a59333360"
-    },
-    {
-      "path": ".claude/skills/ace-veepn/login.mjs",
-      "sha256": "1d3faed38f845ec31bd81f68168300776719348aea1f7e33a4be3560c0e45113"
-    },
-    {
-      "path": ".claude/skills/browser-ui-preview/SKILL.md",
-      "sha256": "d7174566be76e0190c647b72fe140b9aac8fcd27381c11ecc20d0515e7c5ff0a"
-    },
-    {
-      "path": ".claude/skills/browser-web/SKILL.md",
-      "sha256": "821adad928b1695be3d1bc1ec155c199086efe0ac9ef6a71998fbb361b296699"
-    },
-    {
-      "path": ".claude/skills/clean-up-project/SKILL.md",
-      "sha256": "ebdc03bd121b247a4ccee7ecea8de8486ecfed0b725ea53095dff879abf89245"
-    },
-    {
-      "path": ".claude/skills/deploy-doc/SKILL.md",
-      "sha256": "ab7ec5760fca68821eada1d47dbc203b086c67c16a4c51ad69cb99208280b1bc"
+      "path": ".claude/rules/project/harness-vars.md",
+      "sha256": "f5156688426308cf757b196d3a905a3506cf84bceac751a5889ab12eed389b8b"
     },
     {
       "path": ".claude/skills/deploy-production/SKILL.md",
@@ -133,14 +81,6 @@
     {
       "path": ".claude/skills/deploy-production/rsync.md",
       "sha256": "3eb8df56ee2644712684d5341dde2388df7d13d31901fbcee3064c9931295f7a"
-    },
-    {
-      "path": ".claude/skills/recap/SKILL.md",
-      "sha256": "0f79677f534261148b8f70e6a1e85cc301ae7c9005625b77174d755d0a5dfef9"
-    },
-    {
-      "path": ".claude/skills/task-loop-feature/SKILL.md",
-      "sha256": "cbd3961e84f26f3e0c6154aaa8ed8ca7e9dfb500a0e8789861f59641cef42276"
     },
     {
       "path": ".claude/statusline-orchestration.sh",
@@ -172,7 +112,7 @@
     },
     {
       "path": "scripts/delegate/run-gemini.sh",
-      "sha256": "66bd0a5c76ad885bdc7eacd78fdfd5169355a2167860647af8bac15f7636bb1c"
+      "sha256": "526a25e5ea37c72a8df67433f6d3160e15558e13726892bdc53c22f13354444f"
     }
   ],
   "preservePaths": [
@@ -242,11 +182,6 @@
       {
         "event": "PreToolUse",
         "matcher": "Bash",
-        "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/pre-browser-profile-gate.sh"
-      },
-      {
-        "event": "PreToolUse",
-        "matcher": "Bash",
         "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/pre-commit-deploy-doc.sh"
       },
       {
@@ -273,11 +208,6 @@
         "event": "PreToolUse",
         "matcher": "Task",
         "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/pre-task-dispatch-gate.sh"
-      },
-      {
-        "event": "PreToolUse",
-        "matcher": "mcp__(pw_|cloak|playwright|browser).*",
-        "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/pre-browser-profile-gate.sh"
       },
       {
         "event": "SessionStart",
