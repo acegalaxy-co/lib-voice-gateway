@@ -24,7 +24,7 @@
     },
     {
       "path": ".claude/hooks/pre-bash-gate.sh",
-      "sha256": "fbfb430115c9b88c06bdb5d4e2ce71058593d3376cb28852c856c3081c2fa0d4"
+      "sha256": "415f0b0e7e238b74eb5c8c39784b221c508921297c00054da944c8af210f2f57"
     },
     {
       "path": ".claude/hooks/pre-commit-deploy-doc.sh",
